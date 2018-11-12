@@ -84,7 +84,7 @@ Example code to verify the following is defined
 | Count the number of occurrences in a set	| checkJSONCountNumberofBooksInaSet	| checkXMLCountNumberofBooksInaSet |
 | Get all books with price between 5 and 15:	heckJSONCountNumberofBooksPriceRange	| checkXMLCountNumberofBooksPriceRange |
 | Count all Item numbers in the range between 22 and 27.	| checkJSONCountNumberofBooksItemRange	| checkXMLCountNumberofBooksItemRange |
-| Get response then run separate validations	| checkJSONExectueOperationThen|checks |	
+| Get response then run separate validations	| checkJSONExectueOperationThenchecks |	
 
 
 ## Wiremock and Service Virtualisation 
