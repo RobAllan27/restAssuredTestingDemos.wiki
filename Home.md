@@ -72,6 +72,21 @@ It is possible to extract data from JSON or XML message sets, and allows the tes
 
 Example code to verify the following is defined 
 
+| Aim	| Sample JSON Test Method	| Sample XML Test Method|
+|---------------|---------------------|-------------------------|
+| Get the first book category:	| checkJSONFor1stBookCategory	| checkXMLForBooks1stBookCategory |
+| Get the nth book category:	| checkJSONForBooks3rdBookCategory	| checkXMLForBooks3rdBookCategory |
+| Get the last book category:	| checkJSONForBooksLastBookCategory	| checkXMLForBooksLastBookCategory
+| Count the number of occurrences for that fulfil a condition	| checkJSONCountNumberofActionBooks	| checkXMLCountNumberofActionBooks |
+| Count the number of occurrences for that fulfil one of 2 conditions (OR statement)	| checkJSONCountNumberofBooksORstatement	| checkXMLCountNumberofBooksORstatement |
+| Count the number of occurrences for that fulfil 2 conditions (AND statement)	| checkJSONCountNumberofBooksANDstatement	| checkXMLCountNumberofBooksANDstatement |
+| Count the number of occurrences that do not match a single value.	| checkJSONCountNumberofBooksNOTstatement	| checkXMLCountNumberofBooksNOTstatement |
+| Count the number of occurrences in a set	| checkJSONCountNumberofBooksInaSet	| checkXMLCountNumberofBooksInaSet |
+| Get all books with price between 5 and 15:	heckJSONCountNumberofBooksPriceRange	| checkXMLCountNumberofBooksPriceRange |
+| Count all Item numbers in the range between 22 and 27.	| checkJSONCountNumberofBooksItemRange	| checkXMLCountNumberofBooksItemRange |
+| Get response then run separate validations	| checkJSONExectueOperationThen|checks |	
+
+
 ## Wiremock and Service Virtualisation 
 Service Virtualisation allows test teams to deal with cases where network dependencies are not available, by creating virtual assets that can be called. This allows test teams to test earlier, find issues earlier. This section explores the use the Wiremock tool, which allows REST based services to be mocked. A separate section covers the Parasoft Virtualize tool.
 Wiremock allows the user to create a mocked REST service - and further to update with new values.
